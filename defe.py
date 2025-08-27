@@ -1,0 +1,95 @@
+from dataclasses import dataclass
+
+@dataclass
+class Card:
+    def __init__(self, max_amount, focus_importance, frost_importance, lightning_importance, dark_importance):
+        self.maximum = max_amount
+        self.focus = focus_importance
+        self.frost = frost_importance
+        self.lightning = lightning_importance
+        self.dark = dark_importance
+        
+starter_deck = {
+    "Strike" : 4,
+    "Defend" : 4,
+    "Zap" : 1,
+    "Dualcast" : 1
+}
+
+defect_cards = {
+    "Aggregate": Card(0, 0, 0, 0, 0),
+    "All": Card(0, 0, 0, 0, 0),
+    "Amplify": Card(1, 2, 1, 2, 1),
+    "Auto-shields": Card(2, 1, 0, 1, 1),
+    "Ball": Card(2, 1, 0, 2, 0),
+    "Barrage": Card(2, 0, 0, 0, 0),
+    "Beam": Card(1, 0, 0, 0, 0),
+    "Biased": Card(2, 4, 0, 3, 0),
+    "Blizzard": Card(2, 0, 3, 0, 0),
+    "Boot": Card(2, 1, 0, 0, 1),
+    "Buffer": Card(2, 1, 0, 2, 2),
+    "Bullseye": Card(2, 1, 0, 2, 3),
+    "Capacitor": Card(3, 3, 3, 3, 3),
+    "Chaos": Card(0, 0, 0, 0, 0),
+    "Charge": Card(2, 2, 1, 2, 2),
+    "Chill": Card(2, 1, 2, 0, 0),
+    "Claw": Card(0, 0, 0, 0, 0),
+    "Cold": Card(2, 1, 3, 0, 0),
+    "Compile": Card(2, 3, 0, 0, 0),
+    "Consume": Card(2, 4, 3, 3, 3),
+    "Coolheaded": Card(2, 2, 3, 0, 0),
+    "Core": Card(1, 1, 0, 0, 0),
+    "Creative": Card(0, 0, 0, 0, 0),
+    "Darkness": Card(4, 0, 0, 0, 3),
+    "Defend" : Card(99, 0, 0, 0, 0),
+    "Defragment": Card(4, 4, 4, 4, 4),
+    "Doom": Card(1, 0, 0, 0, 1),
+    "Double": Card(2, 0, 0, 4, 0),
+    "Dualcast": Card(2, 1, 1, 2, 4),
+    "Echo": Card(1, 1, 1, 1, 1),
+    "Electrodynamics": Card(2, 2, 0, 4, 0),
+    "Equilibrium": Card(1, 0, 0, 2, 0),
+    "Fission": Card(2, 3, 2, 3, 2),
+    "Force": Card(2, 1, 0, 1, 0),
+    "Ftl": Card(1, 0, 0, 0, 0),
+    "Fusion": Card(1, 0, 0, 1, 0),
+    "Genetic": Card(2, 1, 0, 1, 1),
+    "Glacier": Card(2, 1, 4, 0, 0),
+    "Go": Card(0, 0, 0, 0, 0),
+    "Heatsinks": Card(1, 1, 0, 1, 0),
+    "Hello": Card(0, 0, 0, 0, 0),
+    "Hologram": Card(2, 2, 2, 0, 0),
+    "Hyperbeam": Card(0, 0, 0, 0, 0),
+    "Leap": Card(3, 1, 0, 1, 1),
+    "Loop": Card(4, 2, 2, 2, 4),
+    "Machine": Card(1, 1, 1, 1, 1),
+    "Melter": Card(1, 1, 1, 1, 1),
+    "Meteor": Card(0, 0, 0, 0, 0),
+    "Multi-cast": Card(2, 2, 0, 4, 4),
+    "Overclock": Card(2, 1, 0, 2, 2),
+    "Rainbow": Card(1, 2, 0, 0, 0),
+    "Reboot": Card(2, 1, 1, 1, 1),
+    "Rebound": Card(2, 2, 0, 1, 1),
+    "Recursion": Card(4, 1, 1, 1, 4),
+    "Recycle": Card(2, 1, 0, 2, 0),
+    "Reinforced": Card(0, 0, 0, 0, 0),
+    "Reprogram": Card(0, 0, 0, 0, 0),
+    "Rip": Card(2, 0, 1, 0, 0),
+    "Scrape": Card(0, 0, 0, 0, 0),
+    "Seek": Card(4, 2, 2, 4, 2),
+    "Self": Card(2, 1, 2, 1, 0),
+    "Skim": Card(2, 1, 1, 2, 2),
+    "Stack": Card(0, 0, 0, 0, 0),
+    "Static": Card(1, 1, 0, 1, 0),
+    "Steam": Card(0, 0, 0, 0, 0),
+    "Storm": Card(2, 1, 0, 2, 0),
+    "Streamline": Card(0, 0, 0, 0, 0),
+    "Strike" : Card(99, 0, 0, 0, 0),
+    "Sunder": Card(1, 0, 0, 0, 0),
+    "Sweeping": Card(1, 0, 0, 0, 0),
+    "Tempest": Card(2, 0, 0, 4, 0),
+    "Thunder": Card(1, 0, 0, 1, 0),
+    "Turbo": Card(2, 0, 0, 4, 0),
+    "White": Card(0, 0, 0, 0, 0),
+    "Zap": Card(2, 1, 0, 2, 0)
+}

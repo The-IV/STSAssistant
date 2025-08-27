@@ -1,0 +1,95 @@
+from dataclasses import dataclass
+
+@dataclass
+class Card:
+    def __init__(self, max_amount, strength_importance, block_importance):
+        self.maximum = max_amount
+        self.strength = strength_importance
+        self.block = block_importance
+
+
+# This is the base starting deck for the ironclad (Dictionary)
+starter_deck = {
+    "Strike" : 5,
+    "Defend" : 4,
+    "Bash" : 1
+}
+    
+# Below is where I will assign all 75 ironclad cards their respective values (Dictionary)
+ironclad_cards = {
+    "Anger": Card(2, 2, 1),
+    "Armaments": Card(2, 2, 2),
+    "Barricade": Card(1, 0, 6),
+    "Bash": Card(2, 3, 1),
+    "Battle": Card(2, 1, 2),
+    "Berserk": Card(1, 2, 1),
+    "Blood": Card(2, 3, 1),
+    "Bloodletting": Card(3, 1, 2),
+    "Bludgeon": Card(1, 3, 0),
+    "Body": Card(2, 1, 3),
+    "Brutality": Card(1, 2, 2),
+    "Burning": Card(99, 0, 0),
+    "Carnage": Card(2, 2, 0),
+    "Clash": Card(2, 1, 2),
+    "Cleave": Card(4, 2, 1),
+    "Clothesline": Card(3, 2, 2),
+    "Combust": Card(2, 2, 2),
+    "Corruption": Card(1, 1, 3),
+    "Dark": Card(1, 1, 3),
+    "Defend": Card(99, 1, 3),
+    "Demon": Card(1, 5, 0),
+    "Disarm": Card(2, 2, 2),
+    "Double": Card(2, 3, 1),
+    "Dropkick": Card(2, 2, 1),
+    "Dual": Card(2, 2, 2),
+    "Entrench": Card(2, 0, 4),
+    "Evolve": Card(1, 1, 2),
+    "Exhume": Card(1, 2, 2),
+    "Feed": Card(1, 2, 1),
+    "Feel": Card(1, 0, 4),
+    "Fiend": Card(1, 3, 0),
+    "Fire": Card(1, 2, 1),
+    "Flame": Card(2, 1, 3),
+    "Flex": Card(4, 2, 1),
+    "Ghostly": Card(3, 1, 3),
+    "Havoc": Card(2, 2, 2),
+    "Headbutt": Card(2, 2, 1),
+    "Heavy": Card(2, 4, 0),
+    "Hemokinesis": Card(2, 3, 0),
+    "Immolate": Card(1, 3, 0),
+    "Impervious": Card(2, 0, 5),
+    "Infernal": Card(2, 2, 1),
+    "Inflame": Card(3, 3, 1),
+    "Intimidate": Card(2, 1, 2),
+    "Iron": Card(3, 2, 2),
+    "Juggernaut": Card(1, 2, 3),
+    "Limit": Card(99, 5, 0),
+    "Metallicize": Card(1, 1, 3),
+    "Offering": Card(2, 2, 1),
+    "Perfected": Card(3, 1, 1),
+    "Pommel": Card(3, 1, 2),
+    "Power": Card(2, 1, 3),
+    "Pummel": Card(4, 3, 0),
+    "Rage": Card(3, 2, 2),
+    "Rampage": Card(2, 3, 0),
+    "Reaper": Card(1, 3, 1),
+    "Reckless": Card(3, 2, 1),
+    "Rupture": Card(1, 3, 1),
+    "Searing": Card(1, 2, 0),
+    "Second": Card(2, 1, 3),
+    "Seeing": Card(2, 2, 2),
+    "Sentinel": Card(2, 1, 2),
+    "Sever": Card(2, 2, 0),
+    "Shockwave": Card(2, 1, 3),
+    "Shrug": Card(4, 1, 3),
+    "Spot": Card(2, 3, 1),
+    "Strike": Card(99, 1, 2),
+    "Sword": Card(3, 2, 1),
+    "Thunderclap": Card(2, 2, 1),
+    "True": Card(3, 1, 2),
+    "Twin": Card(3, 2, 1),
+    "Uppercut": Card(2, 2, 1),
+    "Warcry": Card(2, 1, 1),
+    "Whirlwind": Card(1, 1, 0),
+    "Wild": Card(2, 3, 0),
+}
